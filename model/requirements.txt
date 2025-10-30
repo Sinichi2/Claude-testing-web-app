@@ -1,0 +1,6 @@
+langchain 
+qdrant 
+langgraph 
+langchain-chroma 
+langchian-claude 
+langchain-community
