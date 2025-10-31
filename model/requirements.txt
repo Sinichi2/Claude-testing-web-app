@@ -1,6 +1,8 @@
 langchain 
 qdrant 
 langgraph 
-langchain-chroma 
+langchain-qdrant 
 langchian-claude 
-langchain-community
+langchain-community 
+cohere
+
